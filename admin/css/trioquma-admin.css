@@ -1,0 +1,147 @@
+/* TAM Quote Manager - Admin Styles */
+
+.tqm-admin-wrap h1 .tqm-badge {
+    font-size: 14px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+/* ============================================================
+   Quote list table
+   ============================================================ */
+.tqm-quote-table .tqm-badge {
+    font-size: 12px;
+}
+
+/* ============================================================
+   Quote detail grid
+   ============================================================ */
+.tqm-quote-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.tqm-panel {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 24px;
+}
+
+.tqm-panel h2 {
+    margin-top: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Items table */
+.tqm-items-table {
+    margin-top: 16px;
+}
+
+.tqm-items-table td,
+.tqm-items-table th {
+    vertical-align: middle;
+    padding: 10px 12px;
+}
+
+.tqm-product-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tqm-product-cell img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 3px;
+    flex-shrink: 0;
+}
+
+.tqm-price-input {
+    width: 100px;
+    padding: 6px 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 14px;
+    text-align: right;
+}
+
+.tqm-price-input:focus {
+    outline: none;
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+.tqm-line-total {
+    font-weight: 600;
+    color: #2271b1;
+}
+
+.tqm-admin-note {
+    margin-top: 20px;
+}
+
+.tqm-admin-note label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* Meta panel */
+.tqm-meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.tqm-meta-table th {
+    width: 100px;
+    color: #666;
+    font-weight: 600;
+    text-align: left;
+    padding: 6px 8px 6px 0;
+    vertical-align: top;
+    white-space: nowrap;
+}
+
+.tqm-meta-table td {
+    padding: 6px 0;
+    word-break: break-word;
+}
+
+/* Badges - shared */
+.tqm-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.tqm-status-pending   { background:#fff3cd; color:#856404; }
+.tqm-status-reviewing { background:#cce5ff; color:#004085; }
+.tqm-status-quoted    { background:#d4edda; color:#155724; }
+.tqm-status-accepted  { background:#d1ecf1; color:#0c5460; }
+.tqm-status-declined  { background:#f8d7da; color:#721c24; }
+.tqm-status-ordered   { background:#d6d8d9; color:#1b1e21; }
+.tqm-status-expired   { background:#e2e3e5; color:#383d41; }
+
+/* Send button area */
+#tqm-send-quote-btn {
+    min-width: 260px;
+}
+
+.tqm-send-msg {
+    vertical-align: middle;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .tqm-quote-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}

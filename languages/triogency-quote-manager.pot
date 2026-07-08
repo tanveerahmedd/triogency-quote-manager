@@ -1,0 +1,143 @@
+# Copyright (C) 2024 Tanveer Ahmed
+# This file is distributed under the same license as the TAM Quote Manager plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: TAM Quote Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: https://triogency.com/\n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: WP-CLI 2.x\n"
+"X-Domain: tam-quote-manager\n"
+
+#: tam-quote-manager.php
+msgid "TAM Quote Manager requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-tqm-quote.php
+msgid "No items provided for the quote."
+msgstr ""
+
+msgid "Quote #%s"
+msgstr ""
+
+msgid "Quote not found."
+msgstr ""
+
+msgid "Quote is not in a quoted state."
+msgstr ""
+
+msgid "No items selected."
+msgstr ""
+
+msgid "Order created from Quote #%d"
+msgstr ""
+
+#: includes/class-tqm-post-type.php
+msgid "Quotes"
+msgstr ""
+
+msgid "Quote"
+msgstr ""
+
+msgid "New Quote"
+msgstr ""
+
+msgid "Edit Quote"
+msgstr ""
+
+msgid "View Quote"
+msgstr ""
+
+msgid "Search Quotes"
+msgstr ""
+
+msgid "No quotes found."
+msgstr ""
+
+msgid "No quotes in trash."
+msgstr ""
+
+#: includes/class-tqm-cart.php
+msgid "📋 Request a Quote"
+msgstr ""
+
+msgid "Your cart is empty."
+msgstr ""
+
+msgid "Please enter your name and a valid email address."
+msgstr ""
+
+msgid "Security check failed."
+msgstr ""
+
+msgid "Your quote request has been submitted! We'll be in touch shortly."
+msgstr ""
+
+#: admin/class-tqm-admin.php
+msgid "Quotes"
+msgstr ""
+
+msgid "Quote Settings"
+msgstr ""
+
+msgid "Send this quote to the customer?"
+msgstr ""
+
+msgid "Sending…"
+msgstr ""
+
+msgid "Quote sent!"
+msgstr ""
+
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+msgid "Permission denied."
+msgstr ""
+
+msgid "Invalid quote."
+msgstr ""
+
+msgid "Quote sent to customer!"
+msgstr ""
+
+msgid "Order created! Redirecting to payment…"
+msgstr ""
+
+msgid "Quote declined."
+msgstr ""
+
+msgid "Access denied."
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Quote Settings"
+msgstr ""
+
+msgid "Settings saved."
+msgstr ""
+
+msgid "Admin Notification Email"
+msgstr ""
+
+msgid "Email to notify when a new quote is submitted."
+msgstr ""
+
+msgid "Quote Expiry (days)"
+msgstr ""
+
+msgid "How many days after sending the quote it remains valid."
+msgstr ""
+
+msgid "Cart Button Label"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
